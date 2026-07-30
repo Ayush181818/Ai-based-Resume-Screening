@@ -97,5 +97,6 @@ resume-screening-ai/
 ```
 
 ---
+<img width="1759" height="903" alt="image" src="https://github.com/user-attachments/assets/24716700-2d66-438f-924c-f4906ccfab9e" />
 
 
