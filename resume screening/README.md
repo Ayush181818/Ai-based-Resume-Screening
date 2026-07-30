@@ -99,4 +99,9 @@ resume-screening-ai/
 ---
 <img width="1759" height="903" alt="image" src="https://github.com/user-attachments/assets/24716700-2d66-438f-924c-f4906ccfab9e" />
 
+<img width="1754" height="895" alt="image" src="https://github.com/user-attachments/assets/a77dae59-f9fe-4b05-aa59-7faf891480e4" />
+<img width="1369" height="628" alt="image" src="https://github.com/user-attachments/assets/080b4de3-57a7-4cea-9af3-98ba9345a38d" />
+
+
+
 
